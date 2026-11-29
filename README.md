@@ -97,22 +97,9 @@
 </tr>
 </table>
 
-<h2>Consistency signal</h2>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=22yash&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F140625127%3Fu%3D80f6b90c88df40900ee5082bc819ca2a1f6ecf12%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=22yash&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F140625127%3Fu%3D80f6b90c88df40900ee5082bc819ca2a1f6ecf12%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Yash Doke contribution activity" />
-</picture>
-</p>
 
-<hr />
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/22yash">GitHub</a></td>
-</tr>
-</table>
 
-<p align="center"><sub>Yash Doke · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=22yash">GitSkins</a></sub></p>
+
+
